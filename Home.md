@@ -1,3 +1,4 @@
+![fablab chengdu logo](https://github.com/fablab-chengdu/fabcd-website/blob/master/images/fabcd-logo.jpg)
 Welcome to the Fablab Chengdu.  
 Fablab Chengdu(中文:成都国际微观装配制造实验室,简称Fab CD)是一个民营的[创客空间](https://en.wikipedia.org/wiki/Hackerspace)，是成都第一家加入[Fablab全球网络](https://www.fablabs.io)的创客空间。  
 需要首先澄清的是，我们这里所指的创客空间并并非以孵化创业为主要目的的孵化器，这里是以兴趣爱好将成员联系在一起的创客空间。具体见文章[Fablab是什么](Fablab是什么)？  
