@@ -1,8 +1,8 @@
-Welcome to the fab cd.
-Fablab Chengdu(中文:成都国际微观装配制造实验室,简称Fab CD)是一个民营的创客空间，是成都第一家加入[Fablab全球网络](https://www.fablabs.io)的创客空间。
-需要首先澄清的是，我们这里所指的创客空间并并非以孵化创业为主要目的的孵化器，这里是以兴趣爱好将成员联系在一起的创客空间。具体见[Fablab是什么](Fablab是什么)
-目前Fablab Chengdu的有150平米的面积，拥有电子制作区域、3D打印区域、切割与金工区域、教室、公共制作区、图书阅览等功能。
-Fablab Chengdu更是一个交流、造物以及学习造物的社区，通过线下、线上的空间和活动，将人们联系在一起。
+Welcome to the Fablab Chengdu.  
+Fablab Chengdu(中文:成都国际微观装配制造实验室,简称Fab CD)是一个民营的创客空间，是成都第一家加入[Fablab全球网络](https://www.fablabs.io)的创客空间。  
+需要首先澄清的是，我们这里所指的创客空间并并非以孵化创业为主要目的的孵化器，这里是以兴趣爱好将成员联系在一起的创客空间。具体见[Fablab是什么](Fablab是什么)  
+目前Fablab Chengdu的有150平米的面积，拥有电子制作区域、3D打印区域、切割与金工区域、教室、公共制作区、图书阅览等功能。  
+Fablab Chengdu更是一个交流、造物以及学习造物的社区，通过线下、线上的空间和活动，将人们联系在一起。  
 
 # 联系
 io@fablabchengdu.org
