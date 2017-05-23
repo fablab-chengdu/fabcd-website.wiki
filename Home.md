@@ -8,6 +8,6 @@ Fablab Chengdu更是一个交流、造物以及学习造物的社区，通过线
 Fablab Chengdu正式成立于2016年10月，但是其[历史](历史)可以追溯到2014年5月。
 
 # 联系
-io@fablabchengdu.org
+io@fablabchengdu.org  
 成都市金牛区振兴路22号蓝海天地1号411#（临近地铁2号线迎宾大道地铁站A口）   
 ![fablab chengdu logo](https://github.com/fablab-chengdu/fabcd-website/blob/master/images/fabcd-logo.jpg)  
