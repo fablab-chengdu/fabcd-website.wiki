@@ -13,4 +13,4 @@ io@fablabchengdu.org
 # 管理员
 Fablab Chengdu第一任管理员为:@CC,在实验室的时间为:10AM——14:00PM，周一至周五。   
 
-![fablab chengdu logo](https://github.com/fablab-chengdu/fabcd-website/blob/master/images/fabcd-logo.jpg)  
+![fablab chengdu logo](https://github.com/fablab-chengdu/fabcd-website/blob/master/images/logo-white-300.png)  
