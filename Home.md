@@ -1,7 +1,7 @@
 ![fablab chengdu logo](https://github.com/fablab-chengdu/fabcd-website/blob/master/images/logo-white-300.png)  
 Welcome to the Fablab Chengdu.  
 Fablab Chengdu(中文:成都国际微观装配制造实验室,简称Fab CD)是一个民营的[创客空间](https://en.wikipedia.org/wiki/Hackerspace)，是成都第一家加入[Fablab全球网络](https://www.fablabs.io/labs/fablabchengdu)的创客空间。  
-需要首先澄清的是，我们这里所指的创客空间并并非以孵化创业为主要目的的孵化器，这里是以兴趣爱好将成员联系在一起的创客空间。具体见文章[Fablab是什么](Fablab是什么)？  
+需要首先澄清的是，我们这里所指的创客空间并并非以孵化创业为主要目的的孵化器，这里是以兴趣爱好将成员联系在一起的创客空间。具体见文章[Fablab是什么](Fablab是什么)？  ,和全球其它Fablab一样，Fablab Chengdu按照（Fablab宣言)[The-Fab-Charter]来运行。   
 目前Fablab Chengdu的有151平米的面积，拥有[电子制作区域](电子制作区域)、[3D打印区域](3D打印区域)、[切割与金工区域](切割与金工区域)、[教室](教室)、[公共工作区](公共工作区)、[图书阅览](图书阅览)、[娱乐休闲与办公区](娱乐休闲与办公区)等功能。  
 Fablab Chengdu的基本服务主要包括:1，[团队入驻](团队入驻)。2，[会员](会员)。3，[产品设计制造服务](产品设计制造服务)。4，[工具设备使用服务](工具设备使用服务)。  
 Fablab Chengdu鼓励会员们开办一些[课程](课程)，整理了一些[有用资料](Useful-Things)帮助新手学习工具设备使用，让任何人都可以参与。  
@@ -16,4 +16,3 @@ Fablab Chengdu第一任管理员为:@CC。
 管理员手机：18908211835。     
 在实验室的时间为:10AM——14:00PM，周一至周五。    
 如您不是会员，需要使用LAB，可以在此期间前来。  
-
