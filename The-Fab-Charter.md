@@ -25,13 +25,13 @@ Fab labs are available as a community resource, offering open access for individ
 你有啥责任？  
 What are your responsibilities?  
 
-*. 安全：在不伤害人和机器的情况下知道怎么去工作。
-*. 清洁：离开实验室的时候让它比你找到的时候更干净。
-*. 操作：帮助维护、修理，记录工具，供需和事件。
+* 安全：在不伤害人和机器的情况下知道怎么去工作。
+* 清洁：离开实验室的时候让它比你找到的时候更干净。
+* 操作：帮助维护、修理，记录工具，供需和事件。
 
-*. safety: not hurting people or machines
-*. operations: assisting with cleaning, maintaining, and improving the lab
-*. knowledge: contributing to documentation and instruction
+* safety: not hurting people or machines
+* operations: assisting with cleaning, maintaining, and improving the lab
+* knowledge: contributing to documentation and instruction
 
 发明的产权归谁？  
 Who owns fab lab inventions?  
